@@ -14,6 +14,17 @@ To write a Python program that reads two integers, creates a complex number usin
 ## 💻 Program
 Add Code Here
 
+```python
+a = int(input("Enter real part: "))
+b = int(input("Enter imaginary part: "))
+x = complex(a, b)
+print("Complex number:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
+```
+
+
 ## Output
+<img width="572" height="272" alt="image" src="https://github.com/user-attachments/assets/d6cf7a49-78ee-4b45-97f7-3e921bc5fae9" />
 
 ## Result

@@ -32,3 +32,4 @@ print("d:", d)
 <img width="577" height="243" alt="image" src="https://github.com/user-attachments/assets/9a2b3aed-74c7-44d2-a12e-299aaa296eb3" />
 
 ## Result
+Thus, the Python program to evaluate boolean and arithmetic expressions was executed and the output was verified successfully.
